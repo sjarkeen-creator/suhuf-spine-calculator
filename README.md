@@ -1,2 +1,12 @@
-# suhuf-spine-calculator
-Free book spine and cover dimensions calculator by Suhuf Printing &amp; Publishing.
+# Suhuf Book Cover Calculator v1.2
+
+A free browser-based tool for estimating book spine and cover dimensions, developed by Suhuf Printing & Publishing.
+
+## Usage
+Download index.html and open it in a modern browser. Enter the book specifications and review the calculated dimensions. Confirm paper thickness, binding and production tolerances with your printer before preparing final artwork.
+
+## Contributing
+Issues and pull requests are welcome, especially calculation tests, accessibility improvements and translations. This is an experimental community release.
+
+## License
+MIT. Third-party assets retain their own licenses; Suhuf branding is not licensed for endorsement.
