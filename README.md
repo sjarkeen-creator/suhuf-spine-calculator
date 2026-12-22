@@ -1,5 +1,7 @@
 # Suhuf Book Cover Calculator v1.2
 
+**[Open the tool online | تشغيل الأداة مباشرة | Aracı çevrimiçi aç](https://sjarkeen-creator.github.io/suhuf-spine-calculator/)**
+
 A free browser-based tool for estimating book spine and cover dimensions, developed by Suhuf Printing & Publishing.
 
 ## Usage
