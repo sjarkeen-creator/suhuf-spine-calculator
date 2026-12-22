@@ -10,3 +10,11 @@ Issues and pull requests are welcome, especially calculation tests, accessibilit
 
 ## License
 MIT. Third-party assets retain their own licenses; Suhuf branding is not licensed for endorsement.
+
+## العربية
+
+حاسبة مجانية لتقدير سماكة كعب الكتاب وأبعاد الغلاف.
+
+## Türkçe
+
+Kitap sırt kalınlığını ve kapak ölçülerini tahmin etmek için ücretsiz hesaplama aracı.
