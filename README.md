@@ -20,3 +20,7 @@ MIT. Third-party assets retain their own licenses; Suhuf branding is not license
 ## Türkçe
 
 Kitap sırt kalınlığını ve kapak ölçülerini tahmin etmek için ücretsiz hesaplama aracı.
+
+## Screenshot
+
+![suhuf-spine-calculator interface](ChatGPT%20Image%20Dec%2022%2C%202026%2C%2008_07_40%20PM.png)
